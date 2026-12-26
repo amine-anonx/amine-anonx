@@ -24,4 +24,4 @@ Training : HackTheBox, TryHackMe, OverTheWire, picoCTF
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-000000?style=for-the-badge)
 
 ### Contributions
-![snake](https://raw.githubusercontent.com/USERNAME/USERNAME/output/snake.svg)
+![snake](https://raw.githubusercontent.com/amine-anonx/amine-anonx/output/snake.svg)
