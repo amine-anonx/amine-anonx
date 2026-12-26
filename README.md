@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=180&section=header&text=USERNAME&fontColor=ffffff&fontSize=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00ff41&height=180&section=header&text=AnonX&fontColor=ffffff&fontSize=50" />
 </p>
 
 <p align="center">
@@ -8,10 +8,10 @@
 
 ```bash
 $ cat about.txt
-Focus    : Penetration testing, Linux privilege escalation
+School   : 1337 - 42
+Focus    : Offensive security , Red Teaming
 Learning : Windows and Active Directory
-Training : TryHackMe, OverTheWire, picoCTF
-Project  : push_swap (42)
+Training : HackTheBox, TryHackMe, OverTheWire, picoCTF
 ```
 
 ### Arsenal
