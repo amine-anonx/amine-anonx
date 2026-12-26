@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00FF41&center=true&vCenter=true&width=500&lines=%24+whoami;Cybersecurity+=Student;Linux+%7C+Python+%7C+C;Capture+The+Flag+player" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00FF41&center=true&vCenter=true&width=500&lines=%24+whoami;Cybersecurity+Student;Linux+%7C+Python+%7C+C;Capture+The+Flag+player" />
 </p>
 
 ```bash
