@@ -10,7 +10,7 @@
 $ cat about.txt
 School   : 1337 - 42
 Focus    : Offensive security , Red Teaming
-Learning : Windows and Active Directory
+Learning : Advenced concepts -> CPTS / OSCP
 Training : HackTheBox, TryHackMe, OverTheWire, picoCTF
 ```
 
